@@ -121,3 +121,7 @@ line_y = int(h * 0.60)                                       # Counting line ver
 total_frames = 2700                                          # Number of frames to process
 JAM_DURATION_THRESHOLD = 5.0 * fps                           # Stationary duration threshold to trigger jam alert [s]
 ```
+
+## 🎓 Course Context
+
+This project was developed as part of the **Głębokie uczenie maszynowe** (*Deep Learning*) course.
