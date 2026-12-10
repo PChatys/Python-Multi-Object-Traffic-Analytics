@@ -13,12 +13,15 @@ An engineering **Computer Vision Pipeline** in Python designed for automated bid
 
 The pipeline was validated across two distinct road infrastructure environments — **bidirectional urban traffic** (featuring a dedicated bus lane and high vehicle density) and **multi-lane highway traffic**:
 
-| Scenario 1: Urban Infrastructure (Bidirectional Traffic) | Scenario 2: Highway / Expressway |
-| :---: | :---: |
-| <img width="2560" height="1236" alt="91056b1a-5d37-4270-baab-0cb5d9c4fa8b" src="https://github.com/user-attachments/assets/3c70326c-a946-4515-b7be-e4a1cc28357b" />
- | <img width="2551" height="1322" alt="6095b5b5-95d6-4ea6-8e64-75c8333b02a3" src="https://github.com/user-attachments/assets/3b297f7e-eba6-477b-bd57-755ce5da52f6" />
- |
-| *Traffic jam detection across lanes, accurate distinction between a delivery van (white Sprinter in the foreground) and a city bus, and motorcycle tracking near the counting line.* | *Multi-lane vehicle tracking in both directions with accurate classification of heavy trucks (semi-trailers) and passenger cars, plus a slowdown alert in the background.* |
+### Scenario 1: Urban Infrastructure (Bidirectional Traffic)
+<img width="2560" height="1236" alt="91056b1a-5d37-4270-baab-0cb5d9c4fa8b" src="https://github.com/user-attachments/assets/3c70326c-a946-4515-b7be-e4a1cc28357b" />
+
+*Traffic jam detection across lanes, accurate distinction between a delivery van (white Sprinter in the foreground) and a city bus, and motorcycle tracking near the counting line.*
+
+### Scenario 2: Highway / Expressway
+<img width="2551" height="1322" alt="6095b5b5-95d6-4ea6-8e64-75c8333b02a3" src="https://github.com/user-attachments/assets/3b297f7e-eba6-477b-bd57-755ce5da52f6" />
+
+*Multi-lane vehicle tracking in both directions with accurate classification of heavy trucks (semi-trailers) and passenger cars, plus a slowdown alert in the background.*
 
 > **Visualization Legend:**  
 > 🟩 **Green bounding box** — free-flowing vehicle  
