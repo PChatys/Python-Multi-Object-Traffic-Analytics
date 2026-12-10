@@ -24,9 +24,9 @@ The pipeline was validated across two distinct road infrastructure environments 
 *Multi-lane vehicle tracking in both directions with accurate classification of heavy trucks (semi-trailers) and passenger cars, plus a slowdown alert in the background.*
 
 > **Visualization Legend:**  
-> 🟩 **Green bounding box** — free-flowing vehicle  
-> 🟥 **Red bounding box** — stationary vehicle / moving below the velocity threshold  
-> 🟦 **Blue line** — virtual counting cross-section (`y = 0.60 * H`)
+> 🟩 **Green bounding box** - free-flowing vehicle  
+> 🟥 **Red bounding box** - stationary vehicle / moving below the velocity threshold  
+> 🟦 **Blue line** - virtual counting cross-section (`y = 0.60 * H`)
 
 ---
 
@@ -81,9 +81,9 @@ Raw YOLO predictions are refined using the relative height of the bounding box (
 
 The system aggregates telemetry across 5 vehicle categories (mapped to Polish labels in the HUD overlay):
 
-- 🚗 **Auto osobowe** (`car` — Passenger Car)
-- 🚐 **Wan / Dostawczy** (`van` — Delivery Van after geometric refinement)
-- 🚛 **Ciezarowka (TIR)** (`truck` — Heavy Truck / Semi-Trailer)
+- 🚗 **Auto osobowe** (`car` - Passenger Car)
+- 🚐 **Wan / Dostawczy** (`van` - Delivery Van after geometric refinement)
+- 🚛 **Ciezarowka (TIR)** (`truck` - Heavy Truck / Semi-Trailer)
 - 🚌 **Autobus** (`bus`)
 - 🏍️ **Motocykl** (`motorcycle`)
 
