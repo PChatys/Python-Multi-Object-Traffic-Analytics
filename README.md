@@ -84,8 +84,8 @@ The system aggregates telemetry across 5 vehicle categories (mapped to Polish la
 - 🚗 **Auto osobowe** (`car` — Passenger Car)
 - 🚐 **Wan / Dostawczy** (`van` — Delivery Van after geometric refinement)
 - 🚛 **Ciezarowka (TIR)** (`truck` — Heavy Truck / Semi-Trailer)
-- 🚌 **Autobus** (`bus` — Bus)
-- 🏍️ **Motocykl** (`motorcycle` — Motorcycle)
+- 🚌 **Autobus** (`bus`)
+- 🏍️ **Motocykl** (`motorcycle`)
 
 ---
 
